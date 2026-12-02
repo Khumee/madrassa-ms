@@ -2498,6 +2498,244 @@ body.theme-light .example-highlight-box {
   border-top: 1px solid var(--border-color);
 }
 
+/* ========================================================
+   Comparative Analysis Table & Notes System (Hanafi vs Shafi'i)
+   ======================================================== */
+.comparative-study-container {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin: 2.5rem 0;
+  box-shadow: var(--shadow-lg);
+}
+
+.section-title-banner {
+  text-align: center;
+  margin-bottom: 2rem;
+  border-bottom: 2px dashed rgba(212, 175, 55, 0.3);
+  padding-bottom: 1.5rem;
+}
+
+.banner-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #d4af37, #f59e0b);
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 0.6rem;
+  box-shadow: 0 2px 8px rgba(212, 175, 55, 0.3);
+}
+
+.section-title-banner h2 {
+  font-family: var(--font-urdu), serif;
+  font-size: 1.65rem;
+  color: var(--text-accent);
+  margin-bottom: 0.5rem;
+}
+
+.banner-subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.table-responsive-box {
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: rgba(10, 15, 25, 0.6);
+  margin-bottom: 2.5rem;
+}
+
+.comparative-table-modern {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  font-size: 0.94rem;
+}
+
+.comparative-table-modern thead th {
+  background: linear-gradient(180deg, #1e293b, #0f172a);
+  color: #f8fafc;
+  padding: 14px 16px;
+  font-weight: 700;
+  font-size: 0.96rem;
+  border-bottom: 2px solid var(--gold-primary);
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.comparative-table-modern tbody tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  transition: background 0.2s;
+}
+
+.comparative-table-modern tbody tr:hover {
+  background: rgba(212, 175, 55, 0.05);
+}
+
+.comparative-table-modern td {
+  padding: 16px;
+  vertical-align: top;
+  border-left: 1px solid rgba(255, 255, 255, 0.06);
+  line-height: 1.7;
+}
+
+.topic-tag {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--gold-primary);
+  margin-bottom: 4px;
+}
+
+.sub-tag {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.verdict-pill {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.verdict-hanafi {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.verdict-shafii {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.td-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-main);
+  line-height: 1.75;
+}
+
+/* Deep comparative analysis cards */
+.in-depth-card {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.8rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.in-depth-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.header-num-badge {
+  background: linear-gradient(135deg, #d4af37, #b45309);
+  color: #0f172a;
+  font-weight: 800;
+  font-size: 1.2rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 10px rgba(212, 175, 55, 0.4);
+}
+
+.in-depth-card-header h3 {
+  font-family: var(--font-urdu), serif;
+  font-size: 1.4rem;
+  color: var(--gold-primary);
+  margin: 0;
+}
+
+.dual-perspective-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4rem;
+  margin-bottom: 1.4rem;
+}
+
+@media (max-width: 768px) {
+  .dual-perspective-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.perspective-box {
+  padding: 1.4rem;
+  border-radius: 10px;
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.perspective-box.hanafi-box {
+  border-right: 4px solid #10b981;
+}
+
+.perspective-box.shafii-box {
+  border-right: 4px solid #f59e0b;
+}
+
+.perspective-box h4 {
+  font-size: 1.15rem;
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hanafi-box h4 { color: #34d399; }
+.shafii-box h4 { color: #f59e0b; }
+
+.perspective-box ul {
+  padding-right: 1.2rem;
+  margin: 0;
+  font-size: 0.91rem;
+  line-height: 1.8;
+  color: var(--text-main);
+}
+
+.practical-case-box {
+  background: rgba(30, 58, 138, 0.2);
+  border: 1.5px solid rgba(56, 189, 248, 0.3);
+  border-radius: 10px;
+  padding: 1.3rem 1.6rem;
+  margin-top: 1.2rem;
+}
+
+.case-box-title {
+  color: #38bdf8;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.case-box-content {
+  font-size: 0.92rem;
+  line-height: 1.8;
+  color: #e2e8f0;
+  margin: 0;
+}
+
 @media print {
   .app-header, .nav-tabs, .sim-controls, .theme-switcher, .view-controls {
     display: none !important;

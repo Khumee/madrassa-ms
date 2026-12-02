@@ -199,25 +199,25 @@ async function generateAllTopicPDFs() {
   <!-- Slide 2 -->
   <div class="slide-page">
     <div class="slide-header">
-      <h2 class="slide-title">تمثیلِ دوران بمقابلہ تاثیر (شراب کی حرمت)</h2>
+      <h2 class="slide-title">تمثیلِ دوران بمقابلہ تاثیر (مسحِ سر کی تثلیث)</h2>
       <span class="slide-tag">سلائیڈ ۲ / ۸</span>
     </div>
     <div class="slide-content-grid">
       <div class="slide-col-text">
         <ul class="bullets">
-          <li><strong>طردی قیاس (باطل):</strong> «شراب اس لیے حرام ہے کہ اس کا رنگ لال ہے یا وہ مائع ہے»!</li>
-          <li><strong>حقیقی مؤثر علت:</strong> شراب کی حرمت کی اصل علت «اسکار» (نشہ لانا) ہے۔</li>
-          <li><strong>اصول:</strong> جب تک لال مائع رہے گا نشہ ہوگا، مگر لال رنگ کو علت کہنا جہالت ہے۔</li>
+          <li><strong>طردی قیاس (شوافع):</strong> «مسح وضو کا رکن ہے لہٰذا چہرے کی طرح ۳ بار مسنون ہے»۔</li>
+          <li><strong>حنفی نقد:</strong> محض «رکنِ وضو ہونا» تکرار میں مؤثر علت نہیں بلکہ طردی وصف ہے!</li>
+          <li><strong>حقیقی مؤثر علت:</strong> غسل میں تکرار کی علت مبالغہ ہے جبکہ مسح کی شرعی حکمت تخفیف ہے۔</li>
         </ul>
-        <div class="formula-box">شراب کا لال رنگ = طرد | اسکار (نشہ) = علتِ مؤثرہ</div>
+        <div class="formula-box">محض رکنِ وضو ہونا = طرد | شرعی حکمت و مناسبت = علتِ مؤثرہ</div>
       </div>
       <div class="slide-col-visual">
         <div class="visual-box">
-          <div class="visual-icon">🍷</div>
+          <div class="visual-icon">⚖️</div>
           <div class="visual-title">تصویری موازنہ</div>
           <div class="mini-card-row">
-            <span class="mini-card card-red">سرخ رنگ (طرد ❌)</span>
-            <span class="mini-card card-green">اسکار و نشہ (مؤثرہ ✔️)</span>
+            <span class="mini-card card-red">محض رکن ہونا (طرد ❌)</span>
+            <span class="mini-card card-green">شرعی تاثیر و حکمت (مؤثرہ ✔️)</span>
           </div>
         </div>
       </div>
